@@ -1,0 +1,498 @@
+[
+  {
+    "deviceID": "19ff3161-2b3a-40a3-8604-bdc6532d0dab",
+    "deviceType": "CNC",
+    "timestamp": 1619816400000,
+    "location": {
+      "country": "japan",
+      "city": "tokyo",
+      "area": "keiyō-industrial-zone",
+      "factory": "daikibo-factory-meiyo",
+      "section": "section-1"
+    },
+    "data": {
+      "status": "healthy",
+      "temperature": 27
+    }
+  },
+  {
+    "deviceID": "19ff3161-2b3a-40a3-8604-bdc6532d0dab",
+    "deviceType": "CNC",
+    "timestamp": 1619817000000,
+    "location": {
+      "country": "japan",
+      "city": "tokyo",
+      "area": "keiyō-industrial-zone",
+      "factory": "daikibo-factory-meiyo",
+      "section": "section-1"
+    },
+    "data": {
+      "status": "healthy",
+      "temperature": 27
+    }
+  },
+  {
+    "deviceID": "19ff3161-2b3a-40a3-8604-bdc6532d0dab",
+    "deviceType": "CNC",
+    "timestamp": 1619817600000,
+    "location": {
+      "country": "japan",
+      "city": "tokyo",
+      "area": "keiyō-industrial-zone",
+      "factory": "daikibo-factory-meiyo",
+      "section": "section-1"
+    },
+    "data": {
+      "status": "healthy",
+      "temperature": 26
+    }
+  },
+  {
+    "deviceID": "19ff3161-2b3a-40a3-8604-bdc6532d0dab",
+    "deviceType": "CNC",
+    "timestamp": 1619818200000,
+    "location": {
+      "country": "japan",
+      "city": "tokyo",
+      "area": "keiyō-industrial-zone",
+      "factory": "daikibo-factory-meiyo",
+      "section": "section-1"
+    },
+    "data": {
+      "status": "healthy",
+      "temperature": 24
+    }
+  },
+  {
+    "deviceID": "19ff3161-2b3a-40a3-8604-bdc6532d0dab",
+    "deviceType": "CNC",
+    "timestamp": 1619818800000,
+    "location": {
+      "country": "japan",
+      "city": "tokyo",
+      "area": "keiyō-industrial-zone",
+      "factory": "daikibo-factory-meiyo",
+      "section": "section-1"
+    },
+    "data": {
+      "status": "healthy",
+      "temperature": 27
+    }
+  },
+  {
+    "deviceID": "19ff3161-2b3a-40a3-8604-bdc6532d0dab",
+    "deviceType": "CNC",
+    "timestamp": 1619819400000,
+    "location": {
+      "country": "japan",
+      "city": "tokyo",
+      "area": "keiyō-industrial-zone",
+      "factory": "daikibo-factory-meiyo",
+      "section": "section-1"
+    },
+    "data": {
+      "status": "healthy",
+      "temperature": 26
+    }
+  },
+  {
+    "deviceID": "19ff3161-2b3a-40a3-8604-bdc6532d0dab",
+    "deviceType": "CNC",
+    "timestamp": 1619820000000,
+    "location": {
+      "country": "japan",
+      "city": "tokyo",
+      "area": "keiyō-industrial-zone",
+      "factory": "daikibo-factory-meiyo",
+      "section": "section-1"
+    },
+    "data": {
+      "status": "healthy",
+      "temperature": 25
+    }
+  },
+  {
+    "deviceID": "19ff3161-2b3a-40a3-8604-bdc6532d0dab",
+    "deviceType": "CNC",
+    "timestamp": 1619820600000,
+    "location": {
+      "country": "japan",
+      "city": "tokyo",
+      "area": "keiyō-industrial-zone",
+      "factory": "daikibo-factory-meiyo",
+      "section": "section-1"
+    },
+    "data": {
+      "status": "healthy",
+      "temperature": 23
+    }
+  },
+  {
+    "deviceID": "19ff3161-2b3a-40a3-8604-bdc6532d0dab",
+    "deviceType": "CNC",
+    "timestamp": 1619821200000,
+    "location": {
+      "country": "japan",
+      "city": "tokyo",
+      "area": "keiyō-industrial-zone",
+      "factory": "daikibo-factory-meiyo",
+      "section": "section-1"
+    },
+    "data": {
+      "status": "healthy",
+      "temperature": 26
+    }
+  },
+  {
+    "deviceID": "19ff3161-2b3a-40a3-8604-bdc6532d0dab",
+    "deviceType": "CNC",
+    "timestamp": 1619821800000,
+    "location": {
+      "country": "japan",
+      "city": "tokyo",
+      "area": "keiyō-industrial-zone",
+      "factory": "daikibo-factory-meiyo",
+      "section": "section-1"
+    },
+    "data": {
+      "status": "healthy",
+      "temperature": 26
+    }
+  },
+  {
+    "deviceID": "19ff3161-2b3a-40a3-8604-bdc6532d0dab",
+    "deviceType": "CNC",
+    "timestamp": 1619822400000,
+    "location": {
+      "country": "japan",
+      "city": "tokyo",
+      "area": "keiyō-industrial-zone",
+      "factory": "daikibo-factory-meiyo",
+      "section": "section-1"
+    },
+    "data": {
+      "status": "healthy",
+      "temperature": 25
+    }
+  },
+  {
+    "deviceID": "19ff3161-2b3a-40a3-8604-bdc6532d0dab",
+    "deviceType": "CNC",
+    "timestamp": 1619823000000,
+    "location": {
+      "country": "japan",
+      "city": "tokyo",
+      "area": "keiyō-industrial-zone",
+      "factory": "daikibo-factory-meiyo",
+      "section": "section-1"
+    },
+    "data": {
+      "status": "healthy",
+      "temperature": 24
+    }
+  },
+  {
+    "deviceID": "19ff3161-2b3a-40a3-8604-bdc6532d0dab",
+    "deviceType": "CNC",
+    "timestamp": 1619823600000,
+    "location": {
+      "country": "japan",
+      "city": "tokyo",
+      "area": "keiyō-industrial-zone",
+      "factory": "daikibo-factory-meiyo",
+      "section": "section-1"
+    },
+    "data": {
+      "status": "healthy",
+      "temperature": 27
+    }
+  },
+  {
+    "deviceID": "19ff3161-2b3a-40a3-8604-bdc6532d0dab",
+    "deviceType": "CNC",
+    "timestamp": 1619824200000,
+    "location": {
+      "country": "japan",
+      "city": "tokyo",
+      "area": "keiyō-industrial-zone",
+      "factory": "daikibo-factory-meiyo",
+      "section": "section-1"
+    },
+    "data": {
+      "status": "healthy",
+      "temperature": 27
+    }
+  },
+  {
+    "deviceID": "19ff3161-2b3a-40a3-8604-bdc6532d0dab",
+    "deviceType": "CNC",
+    "timestamp": 1619824800000,
+    "location": {
+      "country": "japan",
+      "city": "tokyo",
+      "area": "keiyō-industrial-zone",
+      "factory": "daikibo-factory-meiyo",
+      "section": "section-1"
+    },
+    "data": {
+      "status": "healthy",
+      "temperature": 26
+    }
+  },
+  {
+    "deviceID": "19ff3161-2b3a-40a3-8604-bdc6532d0dab",
+    "deviceType": "CNC",
+    "timestamp": 1619825400000,
+    "location": {
+      "country": "japan",
+      "city": "tokyo",
+      "area": "keiyō-industrial-zone",
+      "factory": "daikibo-factory-meiyo",
+      "section": "section-1"
+    },
+    "data": {
+      "status": "healthy",
+      "temperature": 23
+    }
+  },
+  {
+    "deviceID": "19ff3161-2b3a-40a3-8604-bdc6532d0dab",
+    "deviceType": "CNC",
+    "timestamp": 1619826000000,
+    "location": {
+      "country": "japan",
+      "city": "tokyo",
+      "area": "keiyō-industrial-zone",
+      "factory": "daikibo-factory-meiyo",
+      "section": "section-1"
+    },
+    "data": {
+      "status": "healthy",
+      "temperature": 24
+    }
+  },
+  {
+    "deviceID": "19ff3161-2b3a-40a3-8604-bdc6532d0dab",
+    "deviceType": "CNC",
+    "timestamp": 1619826600000,
+    "location": {
+      "country": "japan",
+      "city": "tokyo",
+      "area": "keiyō-industrial-zone",
+      "factory": "daikibo-factory-meiyo",
+      "section": "section-1"
+    },
+    "data": {
+      "status": "healthy",
+      "temperature": 27
+    }
+  },
+  {
+    "deviceID": "19ff3161-2b3a-40a3-8604-bdc6532d0dab",
+    "deviceType": "CNC",
+    "timestamp": 1619827200000,
+    "location": {
+      "country": "japan",
+      "city": "tokyo",
+      "area": "keiyō-industrial-zone",
+      "factory": "daikibo-factory-meiyo",
+      "section": "section-1"
+    },
+    "data": {
+      "status": "healthy",
+      "temperature": 25
+    }
+  },
+  {
+    "deviceID": "19ff3161-2b3a-40a3-8604-bdc6532d0dab",
+    "deviceType": "CNC",
+    "timestamp": 1619827800000,
+    "location": {
+      "country": "japan",
+      "city": "tokyo",
+      "area": "keiyō-industrial-zone",
+      "factory": "daikibo-factory-meiyo",
+      "section": "section-1"
+    },
+    "data": {
+      "status": "healthy",
+      "temperature": 23
+    }
+  },
+  {
+    "deviceID": "19ff3161-2b3a-40a3-8604-bdc6532d0dab",
+    "deviceType": "CNC",
+    "timestamp": 1619828400000,
+    "location": {
+      "country": "japan",
+      "city": "tokyo",
+      "area": "keiyō-industrial-zone",
+      "factory": "daikibo-factory-meiyo",
+      "section": "section-1"
+    },
+    "data": {
+      "status": "healthy",
+      "temperature": 26
+    }
+  },
+  {
+    "deviceID": "19ff3161-2b3a-40a3-8604-bdc6532d0dab",
+    "deviceType": "CNC",
+    "timestamp": 1619829000000,
+    "location": {
+      "country": "japan",
+      "city": "tokyo",
+      "area": "keiyō-industrial-zone",
+      "factory": "daikibo-factory-meiyo",
+      "section": "section-1"
+    },
+    "data": {
+      "status": "healthy",
+      "temperature": 26
+    }
+  },
+  {
+    "deviceID": "19ff3161-2b3a-40a3-8604-bdc6532d0dab",
+    "deviceType": "CNC",
+    "timestamp": 1619829600000,
+    "location": {
+      "country": "japan",
+      "city": "tokyo",
+      "area": "keiyō-industrial-zone",
+      "factory": "daikibo-factory-meiyo",
+      "section": "section-1"
+    },
+    "data": {
+      "status": "healthy",
+      "temperature": 23
+    }
+  },
+  {
+    "deviceID": "19ff3161-2b3a-40a3-8604-bdc6532d0dab",
+    "deviceType": "CNC",
+    "timestamp": 1619830200000,
+    "location": {
+      "country": "japan",
+      "city": "tokyo",
+      "area": "keiyō-industrial-zone",
+      "factory": "daikibo-factory-meiyo",
+      "section": "section-1"
+    },
+    "data": {
+      "status": "healthy",
+      "temperature": 24
+    }
+  },
+  {
+    "deviceID": "19ff3161-2b3a-40a3-8604-bdc6532d0dab",
+    "deviceType": "CNC",
+    "timestamp": 1619830800000,
+    "location": {
+      "country": "japan",
+      "city": "tokyo",
+      "area": "keiyō-industrial-zone",
+      "factory": "daikibo-factory-meiyo",
+      "section": "section-1"
+    },
+    "data": {
+      "status": "healthy",
+      "temperature": 24
+    }
+  },
+  {
+    "deviceID": "19ff3161-2b3a-40a3-8604-bdc6532d0dab",
+    "deviceType": "CNC",
+    "timestamp": 1619831400000,
+    "location": {
+      "country": "japan",
+      "city": "tokyo",
+      "area": "keiyō-industrial-zone",
+      "factory": "daikibo-factory-meiyo",
+      "section": "section-1"
+    },
+    "data": {
+      "status": "healthy",
+      "temperature": 24
+    }
+  },
+  {
+    "deviceID": "19ff3161-2b3a-40a3-8604-bdc6532d0dab",
+    "deviceType": "CNC",
+    "timestamp": 1619832000000,
+    "location": {
+      "country": "japan",
+      "city": "tokyo",
+      "area": "keiyō-industrial-zone",
+      "factory": "daikibo-factory-meiyo",
+      "section": "section-1"
+    },
+    "data": {
+      "status": "healthy",
+      "temperature": 26
+    }
+  },
+  {
+    "deviceID": "19ff3161-2b3a-40a3-8604-bdc6532d0dab",
+    "deviceType": "CNC",
+    "timestamp": 1619832600000,
+    "location": {
+      "country": "japan",
+      "city": "tokyo",
+      "area": "keiyō-industrial-zone",
+      "factory": "daikibo-factory-meiyo",
+      "section": "section-1"
+    },
+    "data": {
+      "status": "healthy",
+      "temperature": 27
+    }
+  },
+  {
+    "deviceID": "19ff3161-2b3a-40a3-8604-bdc6532d0dab",
+    "deviceType": "CNC",
+    "timestamp": 1619833200000,
+    "location": {
+      "country": "japan",
+      "city": "tokyo",
+      "area": "keiyō-industrial-zone",
+      "factory": "daikibo-factory-meiyo",
+      "section": "section-1"
+    },
+    "data": {
+      "status": "healthy",
+      "temperature": 24
+    }
+  },
+  {
+    "deviceID": "19ff3161-2b3a-40a3-8604-bdc6532d0dab",
+    "deviceType": "CNC",
+    "timestamp": 1619833800000,
+    "location": {
+      "country": "japan",
+      "city": "tokyo",
+      "area": "keiyō-industrial-zone",
+      "factory": "daikibo-factory-meiyo",
+      "section": "section-1"
+    },
+    "data": {
+      "status": "healthy",
+      "temperature": 27
+    }
+  },
+  {
+    "deviceID": "19ff3161-2b3a-40a3-8604-bdc6532d0dab",
+    "deviceType": "CNC",
+    "timestamp": 1619834400000,
+    "location": {
+      "country": "japan",
+      "city": "tokyo",
+      "area": "keiyō-industrial-zone",
+      "factory": "daikibo-factory-meiyo",
+      "section": "section-1"
+    },
+    "data": {
+      "status": "healthy",
+      "temperature": 23
+    }
+  }
+]
